@@ -1,0 +1,15 @@
+INSTALACIÓN (una sola vez)
+1. Firebase > proyecto app-admision-92d77 > Authentication > Users: crea la cuenta de la secretaria.
+   Copia su UID y el de tu cuenta del Calificador.
+2. Firestore > Reglas: pega firestore.rules, cambia UID_DEL_PROFESOR y UID_DE_SECRETARIA, y publica.
+3. Repositorio nuevo en GitHub (ej. WEB-TALTA): sube todo MENOS la carpeta calificador.
+   Copia también tu logo.png de la asistencia. Activa GitHub Pages.
+4. Repositorio APP-ADMISION: sube los 2 archivos de la carpeta calificador (index.html y notas.js).
+5. Abre asistencia.html, entra con la cuenta de la secretaria > Personal > Estudiantes >
+   "Importar datos de la versión anterior" y completa las fechas de nacimiento.
+6. Abre el Calificador con tu cuenta: las notas se envían solas.
+7. Deja de usar la asistencia anterior.
+
+PARA PERSONALIZAR
+- Textos entre [corchetes] en index.html.
+- Fotos: carpeta img/ con foto1.jpg, foto2.jpg y foto3.jpg.
